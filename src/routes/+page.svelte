@@ -66,20 +66,20 @@
 </script>
 
 <div
-	class="flex h-screen flex-col items-center justify-center bg-background px-5 font-bold text-text lg:px-0 dark:bg-background-dark dark:font-normal dark:text-text-dark"
+	class="flex min-h-dvh flex-col items-center justify-center bg-background px-5 py-4 font-bold text-text lg:px-0 dark:bg-background-dark dark:font-normal dark:text-text-dark"
 >
-	<div class="flex w-full flex-col space-y-5 lg:w-3xl lg:space-y-12">
-		<h1 class="flex flex-wrap text-3xl md:text-4xl lg:text-6xl">
+	<div class="flex w-full flex-col space-y-3 lg:w-3xl lg:space-y-12">
+		<h1 class="flex flex-wrap text-3xl break-all md:text-4xl lg:text-6xl">
 			i'm<span class="text-pink-500">_</span>aled<span class="text-pink-500">_</span>wassell<span
 				class="text-pink-500">/</span
 			>
 		</h1>
-		<p class="text-xl">i'm a developer who loves to build things with code! 🚀</p>
+		<p class="text-base lg:text-xl">i'm a developer who loves to build things with code! 🚀</p>
 		<ul class="w-full">
 			{#each links as link, index (link.href)}
 				{@const isLast = index === links.length - 1}
 				<li
-					class="flex w-full justify-end border-dashed border-text text-2xl dark:border-text-dark {isLast
+					class="flex w-full justify-end border-dashed border-text text-lg lg:text-2xl dark:border-text-dark {isLast
 						? 'border-b-0'
 						: 'border-b-2'}"
 				>
@@ -87,9 +87,9 @@
 						href={link.href}
 						rel="external noopener noreferrer"
 						target="_blank"
-						class="flex w-full items-center justify-between gap-2 py-5 text-text transition-colors duration-300 hover:bg-emerald-500 hover:text-text-dark dark:text-text-dark"
+						class="flex w-full items-center justify-between gap-2 py-2.5 text-text transition-colors duration-300 hover:bg-emerald-500 hover:text-text-dark lg:py-5 dark:text-text-dark"
 					>
-						<div class="flex flex-col gap-2">
+						<div class="flex flex-col gap-1 lg:gap-2">
 							{link.text}
 							<p class="text-sm opacity-75">{link.description}</p>
 						</div>
@@ -97,7 +97,7 @@
 							{#each link.icons as icon, index (icon)}
 								{@const icons = link.icons}
 								{@const isLast = index === icons.length - 1}
-								<span class="{icon} size-8 lg:size-12"></span>
+								<span class="{icon} size-6 lg:size-12"></span>
 								{#if !isLast}
 									<span class="font-bold text-pink-500">+</span>
 								{/if}
