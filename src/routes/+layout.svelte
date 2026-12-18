@@ -1,7 +1,5 @@
 <script lang="ts">
 	import '../app.css';
-	import favicon from '#lib/assets/favicon.ico';
-	import faviconSvg from '#lib/assets/favicon.svg';
 
 	let { children } = $props();
 
@@ -16,9 +14,6 @@
 	<meta name="description" content={description} />
 	<meta name="author" content="Aled Wassell" />
 	<link rel="canonical" href={url} />
-
-	<link rel="icon" href={favicon} />
-	<link rel="icon" type="image/svg+xml" href={faviconSvg} />
 
 	<meta property="og:type" content="website" />
 	<meta property="og:url" content={url} />
